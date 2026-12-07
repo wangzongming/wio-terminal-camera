@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="imgs/24795.GIF" alt="Wio Terminal 复古相机" width="282" />
+<img src="imgs/24795-crop.gif" alt="Wio Terminal 复古相机" width="282" />
 
 # Wio Terminal 复古相机
 
@@ -131,7 +131,7 @@ Wio → S3 协议（TCP 8080）：发送 `'U'` + `[4B 小端长度][JPEG]`，S3 
 ├── CONTRIBUTING.md
 ├── CONTRIBUTING.zh_CN.md
 ├── imgs/                         # 效果预览
-│   ├── 24795.GIF
+│   ├── 24795-crop.gif
 │   ├── 左侧.png
 │   └── 右侧.png
 ├── 3d_files/

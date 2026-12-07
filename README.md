@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="imgs/24795.GIF" alt="Wio Terminal Retro Camera" width="282" />
+<img src="imgs/24795-crop.gif" alt="Wio Terminal Retro Camera" width="282" />
 
 # Wio Terminal Retro Camera
 
@@ -131,7 +131,7 @@ Wio → S3 (TCP 8080): `'U'` + `[4-byte little-endian length][JPEG]`. The S3 rep
 ├── CONTRIBUTING.md
 ├── CONTRIBUTING.zh_CN.md
 ├── imgs/                         # preview
-│   ├── 24795.GIF
+│   ├── 24795-crop.gif
 │   ├── 左侧.png
 │   └── 右侧.png
 ├── 3d_files/
