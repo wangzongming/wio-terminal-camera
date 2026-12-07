@@ -1,0 +1,6 @@
+.DS_Store
+*.bin
+compile-result-*.json
+flash-manifest-*.json
+flash-ui-*.html
+serial-debug-*.html
