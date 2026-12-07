@@ -36,18 +36,19 @@ Two boards, two wires; image data goes over Wi-Fi.
 - [Use](#use)
 - [Troubleshooting](#troubleshooting)
 - [Built with](#built-with)
-- [License and contributing](#license-and-contributing)
+- [Contributing](#contributing)
+- [License](#license)
 
 ## Versions
 
-Each version stands on its own. Firmware, wiring, enclosure, and docs belong to that version only. Build and flash the version you are using. Both versions live in this repository.
+Each version stands on its own. Firmware, wiring, enclosure, and docs belong to that version only. Build and flash the version you are using.
 
 | Version | Status | Hardware | Features |
 | --- | --- | --- | --- |
 | v1 | Available | Wio Terminal + XIAO ESP32-S3 Sense, enclosure `3d_files/相机v1.0.step` | Live view, capture, SD album, send to phone |
 | v2 | In development | Expansion board | Expansion board, thermal print |
 
-v2 is part of this project. It is still in development. Keep v1 and v2 firmware, wiring, and enclosure separate. Firmware, schematics, and enclosure for the expansion board and thermal printer are open for contribution.
+v2 is in development.
 
 ## Firmware features (v1)
 
@@ -222,8 +223,10 @@ The S3 build must use `PSRAM=opi` (OPI PSRAM), or the camera buffer allocation f
 - [CodeCraft AI Hardware](https://github.com/Seeed-Solution/codecraft-ai-hardware) provides the framework and tools for vibe-coding hardware.
 - [CodeCraft Hub](https://codecraft.seeed.cc/hub/guide) is a maker community. Share a project with one sentence.
 
-## License and contributing
+## Contributing
 
-[MIT](LICENSE) © [Seeed-Solution](https://github.com/Seeed-Solution). See [CONTRIBUTING.md](CONTRIBUTING.md).
+More developers are welcome. v1 firmware, the v2 expansion board and thermal print, enclosures, and docs can each be contributed on their own. Open an issue or a pull request for the version you are working on. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-More developers are welcome. v1 firmware, the v2 expansion board and thermal print, enclosures, and docs can each be contributed on their own. Open an issue or a pull request for the version you are working on.
+## License
+
+[MIT](LICENSE) © [Seeed-Solution](https://github.com/Seeed-Solution)

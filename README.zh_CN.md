@@ -36,18 +36,19 @@ Wio 负责取景和相册，XIAO ESP32-S3 Sense 负责拍摄，照片进 SD 卡�
 - [使用步骤](#使用步骤)
 - [常见问题](#常见问题)
 - [基于以下平台开发](#基于以下平台开发)
-- [许可与贡献](#许可与贡献)
+- [贡献](#贡献)
+- [许可](#许可)
 
 ## 版本
 
-每个版本各自独立。固件、接线、外壳和文档只对应该版本。按你正在用的版本编译和烧录。两个版本都属于本仓库。
+每个版本各自独立。固件、接线、外壳和文档只对应该版本。按你正在用的版本编译和烧录。
 
 | 版本 | 状态 | 硬件 | 功能 |
 | --- | --- | --- | --- |
 | v1 | 已可用 | Wio Terminal + XIAO ESP32-S3 Sense，外壳 `3d_files/相机v1.0.step` | 取景、拍照、SD 相册、发到手机 |
 | v2 | 开发中 | 扩展板 | 扩展板、热敏打印 |
 
-v2 属于本项目，仍在开发中。v1 与 v2 的固件、接线、外壳分开维护。扩展板和热敏打印的固件、原理图、外壳欢迎一起贡献。
+v2 仍在开发中。
 
 ## 固件功能（v1）
 
@@ -224,8 +225,10 @@ S3 必须使用 `PSRAM=opi`（OPI PSRAM），否则摄像头缓冲区分配失�
 - [CodeCraft Hub](https://codecraft.seeed.cc/hub/guide) 创客社区，可一句话分享自己的作品到社区。
 
 
-## 许可与贡献
+## 贡献
 
-[MIT](LICENSE) © [Seeed-Solution](https://github.com/Seeed-Solution)。贡献方式见 [CONTRIBUTING.zh_CN.md](CONTRIBUTING.zh_CN.md)。
+欢迎更多开发者一起做。v1 固件、v2 扩展板和热敏打印、外壳、文档都可以单独贡献。按你在做的版本开 Issue 或 Pull Request。贡献方式见 [CONTRIBUTING.zh_CN.md](CONTRIBUTING.zh_CN.md)。
 
-欢迎更多开发者一起做。v1 固件、v2 扩展板和热敏打印、外壳、文档都可以单独贡献。按你在做的版本开 Issue 或 Pull Request。
+## 许可
+
+[MIT](LICENSE) © [Seeed-Solution](https://github.com/Seeed-Solution)
