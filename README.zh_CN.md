@@ -226,6 +226,6 @@ S3 必须使用 `PSRAM=opi`（OPI PSRAM），否则摄像头缓冲区分配失�
 
 ## 许可与贡献
 
-[MIT](LICENSE)。贡献方式见 [CONTRIBUTING.zh_CN.md](CONTRIBUTING.zh_CN.md)。
+[MIT](LICENSE) © [Seeed-Solution](https://github.com/Seeed-Solution)。贡献方式见 [CONTRIBUTING.zh_CN.md](CONTRIBUTING.zh_CN.md)。
 
 欢迎更多开发者一起做。v1 固件、v2 扩展板和热敏打印、外壳、文档都可以单独贡献。按你在做的版本开 Issue 或 Pull Request。

@@ -224,6 +224,6 @@ The S3 build must use `PSRAM=opi` (OPI PSRAM), or the camera buffer allocation f
 
 ## License and contributing
 
-[MIT](LICENSE). See [CONTRIBUTING.md](CONTRIBUTING.md).
+[MIT](LICENSE) © [Seeed-Solution](https://github.com/Seeed-Solution). See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 More developers are welcome. v1 firmware, the v2 expansion board and thermal print, enclosures, and docs can each be contributed on their own. Open an issue or a pull request for the version you are working on.
