@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="imgs/24795-crop.gif" alt="Wio Terminal 复古相机" width="282" />
+<img src="imgs/24795-crop.gif" alt="Wio Terminal CCD" width="282" />
 
-# Wio Terminal 复古相机
+# Wio Terminal CCD
 
 **取景、确认、保存。一台装在 Wio Terminal 上的口袋相机。**
 
@@ -66,9 +66,9 @@ v2 仍在开发中。
 
 ## 效果预览
 
-| 左侧 | 右侧 |
+| preview_1 | preview_2 |
 | --- | --- |
-| ![左侧](imgs/左侧.png) | ![右侧](imgs/右侧.png) |
+| ![preview_1](imgs/preview_1.jpg) | ![preview_2](imgs/preview_2.jpg) |
 
 ## 结构
 
@@ -132,8 +132,8 @@ Wio → S3 协议（TCP 8080）：发送 `'U'` + `[4B 小端长度][JPEG]`，S3 
 ├── CONTRIBUTING.zh_CN.md
 ├── imgs/                         # 效果预览
 │   ├── 24795-crop.gif
-│   ├── 左侧.png
-│   └── 右侧.png
+│   ├── preview_1.jpg
+│   └── preview_2.jpg
 ├── 3d_files/
 │   └── 相机v1.0.step             # 外壳结构
 ├── wio terminal/

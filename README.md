@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="imgs/24795-crop.gif" alt="Wio Terminal Retro Camera" width="282" />
+<img src="imgs/24795-crop.gif" alt="Wio Terminal CCD" width="282" />
 
-# Wio Terminal Retro Camera
+# Wio Terminal CCD
 
 **Shoot. Review. Save. A pocket camera on Wio Terminal.**
 
@@ -66,9 +66,9 @@ v2 is in development.
 
 ## Preview
 
-| Left | Right |
+| preview_1 | preview_2 |
 | --- | --- |
-| ![Left](imgs/左侧.png) | ![Right](imgs/右侧.png) |
+| ![preview_1](imgs/preview_1.jpg) | ![preview_2](imgs/preview_2.jpg) |
 
 ## Enclosure
 
@@ -132,8 +132,8 @@ Wio → S3 (TCP 8080): `'U'` + `[4-byte little-endian length][JPEG]`. The S3 rep
 ├── CONTRIBUTING.zh_CN.md
 ├── imgs/                         # preview
 │   ├── 24795-crop.gif
-│   ├── 左侧.png
-│   └── 右侧.png
+│   ├── preview_1.jpg
+│   └── preview_2.jpg
 ├── 3d_files/
 │   └── 相机v1.0.step             # enclosure
 ├── wio terminal/
