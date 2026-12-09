@@ -1,0 +1,409 @@
+{
+  "manifest_version": 1,
+  "identity": {
+    "app_id": "14068",
+    "remote_type": "Global",
+    "org_id": "55135379927488",
+    "account": null,
+    "created_at": "2026-12-07T07:40:53Z"
+  },
+  "info": {
+    "app_name": "Wio Terminal CCD",
+    "excerpt": "Live view on the Wio, capture on the XIAO ESP32-S3 Sense, photos on the SD card, and a page on the phone. Built for makers who want a pocket camera.",
+    "scene": "1",
+    "license": "MIT",
+    "author": "xm",
+    "allow_clone": 1,
+    "allow_commerce": 1,
+    "activity_id": null
+  },
+  "images": [
+    {
+      "path": "imgs/preview_1.jpg",
+      "sha256": "e1e9c7d91e7020b36543aaad039764648cac2fcef16c1db7db40a2d2b190aaf4",
+      "file_url": "https://sensecraft-statics.seeed.cc/refer/pic/1796634445731_me8qkY_preview_1.jpg",
+      "role": "cover"
+    },
+    {
+      "path": "imgs/preview_2.jpg",
+      "sha256": "4abd5a2160e568b0996994672be6985c81a48a473f545ddaf088ede824f14e80",
+      "file_url": "https://sensecraft-statics.seeed.cc/refer/pic/1796634449319_VD2eQS_preview_2.jpg",
+      "role": "gallery"
+    }
+  ],
+  "deployment": {
+    "blocks": [
+      {
+        "content": "This is the available v1. The Wio Terminal shows the preview and album. The XIAO ESP32-S3 Sense runs the camera and access point. The boards need two wires; image data goes over Wi-Fi. The expansion board and thermal print are still in development and are not part of this page.",
+        "id": "p1",
+        "indent": 0,
+        "type": "paragraph"
+      },
+      {
+        "content": "Prepare a Wio Terminal, a XIAO ESP32-S3 Sense, a FAT32 SD card, and an optional Schottky diode such as 1N5819 or SS14. Unplug the Wio 5V wire before flashing the camera board.",
+        "id": "p2",
+        "indent": 0,
+        "type": "paragraph"
+      },
+      {
+        "content": "",
+        "id": "block_1796629983055_ckvhewban",
+        "indent": 0,
+        "type": "paragraph"
+      },
+      {
+        "content": "Enclosure",
+        "id": "block_1796630007347_z5qgrfdh6",
+        "indent": 0,
+        "type": "h1"
+      },
+      {
+        "content": "STEP model: https://github.com/wangzongming/wio-terminal-camera/blob/main/3d_files/%E7%9B%B8%E6%9C%BAv1.0.step",
+        "id": "block_1796630007347_bp1v3ccao",
+        "indent": 0,
+        "type": "paragraph"
+      },
+      {
+        "content": "",
+        "id": "block_1796630008313_vehhg192b",
+        "indent": 0,
+        "type": "paragraph"
+      },
+      {
+        "content": "Wiring (Wio Terminal powers the S3)",
+        "id": "block_1796630068813_0anfdvg1z",
+        "indent": 0,
+        "type": "h2"
+      },
+      {
+        "content": "<img src=\"https://sensecraft-statics.seeed.cc/refer/pic/1796796278386_xSy6IM_pin.png\" alt=\"Wiring\" draggable=\"false\" style=\"max-width: 100%; width: 100%; height: auto; display: block; margin: 8px 0; border-radius: 4px;\" />",
+        "id": "block_1796796300000_pinwiring",
+        "indent": 0,
+        "type": "paragraph"
+      },
+      {
+        "content": "The Wio Terminal 40-pin header matches the Raspberry Pi pinout. On the even row next to pin 1: <code>2: 5V</code>, <code>4: 5V</code>, <code>6: GND</code>.",
+        "id": "block_1796630068813_ed06v0b8h",
+        "indent": 0,
+        "type": "paragraph"
+      },
+      {
+        "content": "Wio Terminal header Connection XIAO ESP32-S3 Sense Pin 2 (5V) Schottky diode in series (1N5819 / SS14). Anode on pin 2, cathode on the S3 5V Pin 6 (GND) Direct GND",
+        "id": "block_1796630068813_h7xm2wae9",
+        "indent": 0,
+        "type": "paragraph"
+      },
+      {
+        "content": "The S3 5V pad is USB VBUS. External 5V through the diode is optional. Without the diode, do not plug the S3 into a computer at the same time: the Wio 5V rail would back-feed the computer USB port through the S3.",
+        "id": "block_1796630068813_ddv6634pl",
+        "indent": 0,
+        "type": "paragraph"
+      },
+      {
+        "content": "Only these two wires are required between the boards. Image data goes over Wi-Fi.",
+        "id": "block_1796630068813_czh15gv52",
+        "indent": 0,
+        "type": "paragraph"
+      },
+      {
+        "content": "Notes:",
+        "id": "block_1796630068813_x9r0w0zis",
+        "indent": 0,
+        "type": "paragraph"
+      },
+      {
+        "content": "Firmware drives <code>OUTPUT_CTR_5V</code> high at boot. Without that, the header has no 5V.",
+        "id": "block_1796630068813_idsgtj8kc",
+        "indent": 0,
+        "type": "bullet"
+      },
+      {
+        "content": "Capture plus Wi-Fi peaks around 300mA. Power the Wio Terminal from USB. Battery-only runtime is short.",
+        "id": "block_1796630068813_37959qyoy",
+        "indent": 0,
+        "type": "bullet"
+      },
+      {
+        "content": "<strong>Unplug the 5V wire before flashing the S3</strong>, so USB and the Wio do not power the S3 at the same time.",
+        "id": "block_1796630068813_509wuovje",
+        "indent": 0,
+        "type": "bullet"
+      },
+      {
+        "content": "Send a photo to a phone",
+        "id": "block_1796630154451_eemqotwkl",
+        "indent": 0,
+        "type": "h1"
+      },
+      {
+        "content": "Join the S3 access point test123 (password 12345678). The S3 accepts the Wio plus one phone.",
+        "id": "block_1796630154451_7a3fxy0ir",
+        "indent": 0,
+        "type": "paragraph"
+      },
+      {
+        "content": "The phone should open a page on its own (iPhone pops up; Android needs the “Sign in to network” notification). Or open <a href=\"http://192.168.4.1\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color: #409eff; text-decoration: none; border-bottom: 1px solid #409eff;\">http://192.168.4.1</a>.",
+        "id": "block_1796630154451_r5j4sve05",
+        "indent": 0,
+        "type": "paragraph"
+      },
+      {
+        "content": "In the Wio album, select a photo and press B. The S3 relays it and the page updates. Long-press to save.",
+        "id": "block_1796630154451_y3yqdyvvt",
+        "indent": 0,
+        "type": "paragraph"
+      },
+      {
+        "content": "The page keeps only the latest photo. Powering off the S3 clears it. The original stays on the Wio SD card.",
+        "id": "block_1796630154451_mfv8xhllx",
+        "indent": 0,
+        "type": "paragraph"
+      },
+      {
+        "content": "The iPhone captive popup cannot save images. Tap Cancel at the top, choose “Use Without Internet”, then open <a href=\"http://192.168.4.1\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color: #409eff; text-decoration: none; border-bottom: 1px solid #409eff;\">http://192.168.4.1</a> in Safari and long-press the image to add it to Photos.",
+        "id": "block_1796630154451_hqnlj6u6t",
+        "indent": 0,
+        "type": "paragraph"
+      },
+      {
+        "content": "The access point has no internet. If iPhone or Android warns about that, stay connected.",
+        "id": "block_1796630154451_lrobwlb8o",
+        "indent": 0,
+        "type": "paragraph"
+      },
+      {
+        "content": "Wio → S3 (TCP 8080): 'U' + [4-byte little-endian length][JPEG]. The S3 replies 'K' on success.",
+        "id": "block_1796630154451_3r68uk015",
+        "indent": 0,
+        "type": "paragraph"
+      },
+      {
+        "content": "Protocol",
+        "id": "block_1796630169475_n19y2r45v",
+        "indent": 0,
+        "type": "h1"
+      },
+      {
+        "content": "The S3 access point is test123 (password 12345678, channel 13, IP 192.168.4.1).",
+        "id": "block_1796630169475_2w89bcniz",
+        "indent": 0,
+        "type": "paragraph"
+      },
+      {
+        "content": "Preview (UDP 8081): Wio sends ['F'][seq]. The S3 returns datagrams [seq][idx][total][JPEG chunk ≤1200B]. Frame is 160×120 with adaptive quality, about 2KB each. A loss drops one frame. The Wio retries after 300ms.",
+        "id": "block_1796630169475_y2pqqb4wt",
+        "indent": 0,
+        "type": "paragraph"
+      },
+      {
+        "content": "Capture (TCP 8080, persistent): Wio sends 'P'. The S3 briefly switches to 320×240 high quality and returns [4-byte little-endian length][JPEG]. Length 0 means failure.",
+        "id": "block_1796630169475_41wm7hab7",
+        "indent": 0,
+        "type": "paragraph"
+      },
+      {
+        "content": "The Wio Terminal talks to its Wi-Fi chip over UART (about 60KB/s), so that link is the bottleneck. Preview frames must stay small and stable in size. Wi-Fi power save on the Wio must stay off, or the access point buffers data and the picture stalls for seconds at a time.",
+        "id": "block_1796630169475_6r4ulhflx",
+        "indent": 0,
+        "type": "paragraph"
+      },
+      {
+        "content": "Github ",
+        "id": "p3",
+        "indent": 0,
+        "type": "h1"
+      },
+      {
+        "content": "https://github.com/wangzongming/wio-terminal-camera",
+        "id": "block_1796630106096_xs74qlmf6",
+        "indent": 0,
+        "type": "paragraph"
+      },
+      {
+        "content": "",
+        "id": "block_1796629978058_9u01u67e5",
+        "indent": 0,
+        "type": "paragraph"
+      },
+      {
+        "content": "",
+        "id": "block_1796629978245_lad8fslp1",
+        "indent": 0,
+        "type": "paragraph"
+      },
+      {
+        "content": "Flash the camera board",
+        "expanded": true,
+        "id": "s1",
+        "indent": 0,
+        "title": "Flash the camera board",
+        "type": "step"
+      },
+      {
+        "content": "Unplug the Wio Terminal 5V wire from the S3, then connect the XIAO ESP32-S3 Sense to the computer over USB. Use the tool below to write the camera firmware at 0x0. After the write finishes, flash the display board.",
+        "id": "p4",
+        "indent": 0,
+        "type": "paragraph"
+      },
+      {
+        "config": {
+          "device_id": "113991115",
+          "device_type": "32",
+          "firmware_name": "1796629233326_PST1yp_xiao-esp32s3-sense-camera-merged.bin",
+          "firmware_size": "8388608",
+          "firmware_url": "https://sensecraft-statics.seeed.cc/refer/firmware/55135379927488/1796629233326_PST1yp_xiao-esp32s3-sense-camera-merged.bin",
+          "flash_address": "0x0",
+          "flash_address_adapted": true,
+          "flash_mode": "bin",
+          "flash_target": "",
+          "full_flash": false,
+          "muse_gadget": false,
+          "precheck_fields": [],
+          "project_zip_name": "",
+          "project_zip_size": "",
+          "project_zip_url": ""
+        },
+        "id": "ff_s3",
+        "type": "flash-firmware"
+      },
+      {
+        "content": "Flash the display board",
+        "expanded": true,
+        "id": "s2",
+        "indent": 0,
+        "title": "Flash the display board",
+        "type": "step"
+      },
+      {
+        "content": "Connect the Wio Terminal to the computer over USB. Use the tool below to write the display firmware at 0x4000. Do not write the camera board merged image to the Wio Terminal. After the write finishes, wire the boards and power them before checking live view.",
+        "id": "p5",
+        "indent": 0,
+        "type": "paragraph"
+      },
+      {
+        "config": {
+          "device_id": "102991299",
+          "device_type": "7",
+          "firmware_name": "1796629236511_WToANd_wio-terminal-camera-app.bin",
+          "firmware_size": "145728",
+          "firmware_url": "https://sensecraft-statics.seeed.cc/refer/firmware/55135379927488/1796629236511_WToANd_wio-terminal-camera-app.bin",
+          "flash_address": "0x4000",
+          "flash_address_adapted": true,
+          "flash_mode": "bin",
+          "flash_target": "",
+          "full_flash": false,
+          "muse_gadget": false,
+          "precheck_fields": [],
+          "project_zip_name": "",
+          "project_zip_size": "",
+          "project_zip_url": ""
+        },
+        "id": "ff_wio",
+        "type": "flash-firmware"
+      },
+      {
+        "content": "Wire and power on",
+        "expanded": true,
+        "id": "s3",
+        "indent": 0,
+        "title": "Wire and power on",
+        "type": "step"
+      },
+      {
+        "content": "<img src=\"https://sensecraft-statics.seeed.cc/refer/pic/1796796278386_xSy6IM_pin.png\" alt=\"Wiring\" draggable=\"false\" style=\"max-width: 100%; width: 100%; height: auto; display: block; margin: 8px 0; border-radius: 4px;\" />",
+        "id": "block_1796796300001_pinwirestep",
+        "indent": 0,
+        "type": "paragraph"
+      },
+      {
+        "content": "On the Wio Terminal 40-pin header, the even row next to pin 1 is 2: 5V and 6: GND. Connect pin 2 through a Schottky diode to the S3 5V pad, anode on pin 2 and cathode on the S3. Connect pin 6 directly to S3 GND.",
+        "id": "p6",
+        "indent": 0,
+        "type": "paragraph"
+      },
+      {
+        "content": "Insert a FAT32 SD card and power the Wio Terminal over USB. The S3 starts its access point in about 2 seconds. The Wio joins and enters preview. If the screen shows Connecting camera, check power and wiring. The Wio retries on its own.",
+        "id": "p7",
+        "indent": 0,
+        "type": "paragraph"
+      },
+      {
+        "content": "Capture and browse the album",
+        "expanded": true,
+        "id": "s4",
+        "indent": 0,
+        "title": "Capture and browse the album",
+        "type": "step"
+      },
+      {
+        "content": "On preview, press A to capture and open the confirm screen. Press B to save to the SD card, or A to cancel and resume preview. A failed save can be retried with B. Photos are 320×240 files in the card root, named like IMG_0000.jpg.",
+        "id": "p8",
+        "indent": 0,
+        "type": "paragraph"
+      },
+      {
+        "content": "Press C to open the album. Stick up or left for the previous photo, down or right for the next. Press the stick to delete; a second confirm is required. Press C to return to preview.",
+        "id": "p9",
+        "indent": 0,
+        "type": "paragraph"
+      },
+      {
+        "content": "Send a photo to a phone",
+        "expanded": true,
+        "id": "s5",
+        "indent": 0,
+        "title": "Send a photo to a phone",
+        "type": "step"
+      },
+      {
+        "content": "Join the access point test123. The passphrase is the firmware default 12345678. The access point accepts the Wio plus one phone. The page usually opens by itself, or open http://192.168.4.1.",
+        "id": "p10",
+        "indent": 0,
+        "type": "paragraph"
+      },
+      {
+        "content": "In the Wio album, select a photo and press B. The page shows the photo just sent. Long-press to save it. The iPhone captive popup cannot save images: tap Cancel, choose Use Without Internet, then open the same address in Safari and long-press the image. The page keeps only the latest photo. Powering off the S3 clears that page. The original stays on the SD card.",
+        "id": "p11",
+        "indent": 0,
+        "type": "paragraph"
+      }
+    ],
+    "myModels": []
+  },
+  "bom": {
+    "materials": [
+      {
+        "id": "102991299",
+        "name": "Wio Terminal (D51R)",
+        "quantity": "1",
+        "note": "",
+        "buy_url": "https://www.seeedstudio.com/Wio-Terminal-p-4509.html?___store=retailer"
+      },
+      {
+        "id": "113991115",
+        "name": "Seeed Studio XIAO ESP32S3 Sense",
+        "quantity": "1",
+        "note": "",
+        "buy_url": "https://www.seeedstudio.com/XIAO-ESP32S3-Sense-p-5639.html?___store=retailer"
+      },
+      {
+        "name": "Schottky diode 1N5819 or SS14",
+        "quantity": "1",
+        "note": "Optional series diode between Wio pin 2 and S3 5V",
+        "buy_url": ""
+      },
+      {
+        "name": "FAT32 microSD card",
+        "quantity": "1",
+        "note": "Stores 320x240 photos in the card root",
+        "buy_url": ""
+      }
+    ]
+  },
+  "sync": {
+    "local_revision": 7,
+    "last_pushed_revision": 6,
+    "last_pushed_at": "2026-12-07T09:14:12Z",
+    "last_pushed_hash": "sha256:2cff8728841cb8270f59fd2dd3b51ea4060ab23df3279f79345e50358c5d42a4"
+  }
+}

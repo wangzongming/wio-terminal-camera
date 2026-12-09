@@ -89,6 +89,8 @@ v2 仍在开发中。
 
 ## 接线（Wio Terminal 供电给 S3）
 
+![接线](imgs/pin.png)
+
 Wio Terminal 40Pin 排针与树莓派排针定义一致，靠近 1 号脚一侧的偶数列依次为 `2: 5V`、`4: 5V`、`6: GND`。
 
 | Wio Terminal 排针 | 连接方式 | XIAO ESP32-S3 Sense |
@@ -133,7 +135,8 @@ Wio → S3 协议（TCP 8080）：发送 `'U'` + `[4B 小端长度][JPEG]`，S3 
 ├── imgs/                         # 效果预览
 │   ├── 24795-crop.gif
 │   ├── preview_1.jpg
-│   └── preview_2.jpg
+│   ├── preview_2.jpg
+│   └── pin.png                   # 接线图
 ├── 3d_files/
 │   └── 相机v1.0.step             # 外壳结构
 ├── wio terminal/

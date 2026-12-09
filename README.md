@@ -89,6 +89,8 @@ Photos are `IMG_0000.jpg`, `IMG_0001.jpg`, … in the SD card root (320×240).
 
 ## Wiring (Wio Terminal powers the S3)
 
+![Wiring](imgs/pin.png)
+
 The Wio Terminal 40-pin header matches the Raspberry Pi pinout. On the even row next to pin 1: `2: 5V`, `4: 5V`, `6: GND`.
 
 | Wio Terminal header | Connection | XIAO ESP32-S3 Sense |
@@ -133,7 +135,8 @@ Wio → S3 (TCP 8080): `'U'` + `[4-byte little-endian length][JPEG]`. The S3 rep
 ├── imgs/                         # preview
 │   ├── 24795-crop.gif
 │   ├── preview_1.jpg
-│   └── preview_2.jpg
+│   ├── preview_2.jpg
+│   └── pin.png                   # wiring
 ├── 3d_files/
 │   └── 相机v1.0.step             # enclosure
 ├── wio terminal/
